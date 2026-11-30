@@ -5,8 +5,8 @@
       "resolved": "github:NixOS/nixpkgs/39ad350a0602fa0a58a544344e3e9187526ea45c#golangci-lint"
     },
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2026-11-21T08:18:15Z",
-      "resolved": "github:NixOS/nixpkgs/93a9ed0a866099a230ed5146a5bb7d16fd5c9b14?lastModified=1795249095"
+      "last_modified": "2026-11-29T13:33:18Z",
+      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea?lastModified=1795959198"
     },
     "go@1.27.0": {
       "last_modified": "2026-08-27T07:16:00Z",
@@ -264,8 +264,8 @@
       }
     },
     "ko@0.19.1": {
-      "last_modified": "2026-11-13T07:26:56Z",
-      "resolved": "github:NixOS/nixpkgs/e126e9e73c335158ff8279ac14d5f4afec153716#ko",
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#ko",
       "source": "devbox-search",
       "version": "0.19.1",
       "systems": {
@@ -273,21 +273,21 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/5hq80qs7f3gaz33izic4v9acx91bqsi2-ko-0.19.1",
+              "path": "/nix/store/jvf6xkirqaybsv9fx489zhm2jrvjghgy-ko-0.19.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/5hq80qs7f3gaz33izic4v9acx91bqsi2-ko-0.19.1"
+          "store_path": "/nix/store/jvf6xkirqaybsv9fx489zhm2jrvjghgy-ko-0.19.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/j973f86yliw0nrh8dv8m64nmphq0jszz-ko-0.19.1",
+              "path": "/nix/store/zf84x7fd9d30ridqdcbijaqv0amiqya7-ko-0.19.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/j973f86yliw0nrh8dv8m64nmphq0jszz-ko-0.19.1"
+          "store_path": "/nix/store/zf84x7fd9d30ridqdcbijaqv0amiqya7-ko-0.19.1"
         },
         "x86_64-darwin": {
           "outputs": [
@@ -303,11 +303,11 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vdays8y3q2fqjllzllq9hpzdccxd6z6a-ko-0.19.1",
+              "path": "/nix/store/ajcpzs7fld6rrs4iblxba4dcswzgdzav-ko-0.19.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/vdays8y3q2fqjllzllq9hpzdccxd6z6a-ko-0.19.1"
+          "store_path": "/nix/store/ajcpzs7fld6rrs4iblxba4dcswzgdzav-ko-0.19.1"
         }
       }
     },
