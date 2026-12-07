@@ -5,8 +5,8 @@
       "resolved": "github:NixOS/nixpkgs/39ad350a0602fa0a58a544344e3e9187526ea45c#golangci-lint"
     },
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2026-11-29T13:33:18Z",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea?lastModified=1795959198"
+      "last_modified": "2026-12-01T11:01:33Z",
+      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230?lastModified=1796122893"
     },
     "go@1.27.0": {
       "last_modified": "2026-08-27T07:16:00Z",
