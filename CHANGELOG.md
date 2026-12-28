@@ -2,7 +2,7 @@
 
 All notable changes to the Truvity fork of amazon-eks-pod-identity-webhook are documented here.
 
-## Unreleased
+## v2.1.0
 
 - New value `pki.certManager.certificate.privateKey` (`algorithm`, `size`) chooses the private key of the cert-manager serving certificate. It is empty by default, which renders the same manifests as before.
 
