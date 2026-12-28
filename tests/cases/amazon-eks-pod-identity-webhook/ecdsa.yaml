@@ -1,0 +1,10 @@
+# The serving certificate with an ECDSA private key. Only the Certificate is
+# recorded in the golden: it is the one manifest these values change.
+config:
+  defaultAwsRegion: eu-example-1
+pki:
+  certManager:
+    certificate:
+      privateKey:
+        algorithm: ECDSA
+        size: 256

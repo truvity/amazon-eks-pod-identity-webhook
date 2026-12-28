@@ -74,6 +74,7 @@ helm install amazon-eks-pod-identity-webhook jkroepke/amazon-eks-pod-identity-we
 | pki.caBundle | string | `""` | ca bundle of the manual generated server tls key |
 | pki.cert | string | `""` | manual generated server tls cert. Used if pki.certManager.enabled is false |
 | pki.certManager.certificate.duration | string | `"2160h"` | lifetime of the generated server certificate. 2160h=90d |
+| pki.certManager.certificate.privateKey | object | `{}` | private key of the server certificate: `algorithm` (RSA, ECDSA or Ed25519) and `size` (RSA 2048-8192; ECDSA 256, 384 or 521; ignored for Ed25519). Empty keeps cert-manager's default. cert-manager older than 1.18 does not replace an existing key by default, so changing this there also needs the `<fullname>-cert` Secret deleted. |
 | pki.certManager.certificate.renewBefore | string | `"360h"` | renew time before server certificate expires. 360h=15d |
 | pki.certManager.enabled | bool | `true` | use cert-manager to generate the webhook server certificates |
 | pki.certManager.existingIssuer.enabled | bool | `false` | Use an existing cert-manager issuer. |

@@ -1,0 +1,8 @@
+# Refused: the algorithm is not one of RSA, ECDSA, Ed25519.
+config:
+  defaultAwsRegion: eu-example-1
+pki:
+  certManager:
+    certificate:
+      privateKey:
+        algorithm: DSA

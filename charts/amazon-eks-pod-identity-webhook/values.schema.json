@@ -202,6 +202,55 @@
                 },
                 "renewBefore": {
                   "type": "string"
+                },
+                "privateKey": {
+                  "type": "object",
+                  "properties": {
+                    "algorithm": {
+                      "enum": ["RSA", "ECDSA", "Ed25519"]
+                    },
+                    "size": {
+                      "type": "integer"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "allOf": [
+                    {
+                      "$comment": "no algorithm means cert-manager's default, RSA",
+                      "if": {
+                        "properties": {
+                          "algorithm": {
+                            "const": "RSA"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "size": {
+                            "minimum": 2048,
+                            "maximum": 8192
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "required": ["algorithm"],
+                        "properties": {
+                          "algorithm": {
+                            "const": "ECDSA"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "size": {
+                            "enum": [256, 384, 521]
+                          }
+                        }
+                      }
+                    }
+                  ]
                 }
               }
             },
