@@ -1,0 +1,25 @@
+---
+# Source: amazon-eks-pod-identity-webhook/templates/certificate.yaml
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: webhook-amazon-eks-pod-identity-webhook
+  namespace: default
+spec:
+  secretName: "webhook-amazon-eks-pod-identity-webhook-cert"
+  commonName: "webhook-amazon-eks-pod-identity-webhook"
+  dnsNames:
+    - "webhook-amazon-eks-pod-identity-webhook"
+    - "webhook-amazon-eks-pod-identity-webhook.default"
+    - "webhook-amazon-eks-pod-identity-webhook.default.svc"
+    - "webhook-amazon-eks-pod-identity-webhook.default.svc.local"
+  duration: "2160h"
+  renewBefore: "360h"
+  privateKey:
+    algorithm: ECDSA
+    size: 256
+  issuerRef:
+    name: webhook-amazon-eks-pod-identity-webhook
+    kind: Issuer
+
+

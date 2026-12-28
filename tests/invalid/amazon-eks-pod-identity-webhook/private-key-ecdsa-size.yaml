@@ -1,0 +1,9 @@
+# Refused: an RSA size on an ECDSA key.
+config:
+  defaultAwsRegion: eu-example-1
+pki:
+  certManager:
+    certificate:
+      privateKey:
+        algorithm: ECDSA
+        size: 2048

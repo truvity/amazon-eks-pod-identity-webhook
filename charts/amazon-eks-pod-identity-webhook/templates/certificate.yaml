@@ -15,6 +15,10 @@ spec:
     - "{{ $fullName }}.{{ include "amazon-eks-pod-identity-webhook.namespace" . }}.svc.local"
   duration: "{{ .Values.pki.certManager.certificate.duration }}"
   renewBefore: "{{ .Values.pki.certManager.certificate.renewBefore }}"
+  {{- with .Values.pki.certManager.certificate.privateKey }}
+  privateKey:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
   issuerRef:
     {{- if .Values.pki.certManager.existingIssuer.enabled }}
     name: {{ .Values.pki.certManager.existingIssuer.name }}

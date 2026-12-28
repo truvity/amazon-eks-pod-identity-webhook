@@ -1,0 +1,8 @@
+# Refused: without an algorithm the key is RSA, and 256 is not an RSA size.
+config:
+  defaultAwsRegion: eu-example-1
+pki:
+  certManager:
+    certificate:
+      privateKey:
+        size: 256

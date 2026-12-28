@@ -93,6 +93,11 @@ chart-lint:
     diff -u tests/golden/amazon-eks-pod-identity-webhook/default.yaml \
         <(helm template webhook charts/amazon-eks-pod-identity-webhook \
             --values tests/cases/amazon-eks-pod-identity-webhook/default.yaml)
+    # Golden: an ECDSA serving key, the Certificate only.
+    diff -u tests/golden/amazon-eks-pod-identity-webhook/ecdsa.yaml \
+        <(helm template webhook charts/amazon-eks-pod-identity-webhook \
+            --values tests/cases/amazon-eks-pod-identity-webhook/ecdsa.yaml \
+            --show-only templates/certificate.yaml)
     # Every fixture under tests/invalid/ must be refused by values.schema.json.
     for fixture in tests/invalid/amazon-eks-pod-identity-webhook/*; do
         if helm template webhook charts/amazon-eks-pod-identity-webhook --values "$fixture" >/dev/null 2>&1; then
@@ -106,6 +111,10 @@ golden:
     helm template webhook charts/amazon-eks-pod-identity-webhook \
         --values tests/cases/amazon-eks-pod-identity-webhook/default.yaml \
         >tests/golden/amazon-eks-pod-identity-webhook/default.yaml
+    helm template webhook charts/amazon-eks-pod-identity-webhook \
+        --values tests/cases/amazon-eks-pod-identity-webhook/ecdsa.yaml \
+        --show-only templates/certificate.yaml \
+        >tests/golden/amazon-eks-pod-identity-webhook/ecdsa.yaml
 
 # Package Helm chart locally
 helm-package:
